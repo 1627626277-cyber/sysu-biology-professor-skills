@@ -1,0 +1,4 @@
+interface:
+  display_name: "中大848细胞生物学教授"
+  short_description: "支持讲解、出题、实验设计和丁王对比的848导师"
+  default_prompt: "Use $sysu-848-cell-biology-professor to run /讲解 细胞骨架 and give me one Socratic Probe."
